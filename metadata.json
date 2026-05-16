@@ -1,0 +1,6 @@
+{
+  "name": "Deng AI",
+  "description": "High-fidelity neural translation and text-to-speech engine optimized for Kurdish dialects and global languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
